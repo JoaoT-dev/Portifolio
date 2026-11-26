@@ -13,9 +13,10 @@
 
     <header class="navbar">
         <div class="container navbar-content">
-            <a class="logo" href="#inicio">João Tombi</a>
+            <a class="logo" href="#sobre">João Tombi</a>
             <nav aria-label="Navegação principal">
                 <a href="#sobre" data-i18n="nav-about">Sobre</a>
+                <a href="#habilidades" data-i18n="nav-skills">Habilidades</a>
                 <a href="#projetos" data-i18n="nav-projects">Projetos</a>
                 <a href="#experiencias" data-i18n="nav-experience">Experiências</a>
                 <a href="#contato" data-i18n="nav-contact">Contato</a>
@@ -33,23 +34,14 @@
                 </select>
 
                 <button id="language-toggle" class="lang-toggle" type="button" aria-label="Alternar idioma para Inglês">PT / EN</button>
-            </nav>
+            </div>
         </div>
     </header>
 
-    <main id="inicio">
-        <section class="hero-section" aria-labelledby="hero-title">
-            <div class="container hero-content">
-                <p class="eyebrow" data-i18n="hero-eyebrow">Tecnologia da Informação</p>
-                <h1 id="hero-title" data-i18n="hero-title">Construindo soluções com curiosidade e prática.</h1>
-                <p class="hero-lede" data-i18n="hero-lede">Sou João Tombi, estudante de TI com formação técnica em Redes de Computadores e interesse em desenvolvimento, cloud e infraestrutura.</p>
-                <a href="#projetos" class="portfolio-button" data-i18n="link-view-projects">Ver projetos</a>
-            </div>
-        </section>
-
+    <main>
         <div class="container">
             <section id="sobre" class="section about-section" aria-labelledby="about-title">
-                <div class="section-heading"><p class="section-number">01</p><h2 id="about-title" data-i18n="about-title">Sobre mim</h2></div>
+                <div class="section-heading"><h2 id="about-title" data-i18n="about-title">Sobre mim</h2></div>
                 <div class="about-copy">
                     <p data-i18n="about-p1">Olá! Sou estudante de Tecnologia da Informação, com formação técnica em Redes de Computadores e interesse em desenvolvimento de software, computação e infraestrutura.</p>
                     <p data-i18n="about-p2">Gosto de aprender por meio da prática e transformar conhecimentos em projetos, explorando diferentes áreas da tecnologia e buscando constantemente evoluir minhas habilidades técnicas.</p>
@@ -59,30 +51,40 @@
                 </div>
             </section>
 
+            <section id="habilidades" class="section" aria-labelledby="skills-title">
+                <div class="section-heading"><h2 id="skills-title" data-i18n="skills-title">Habilidades técnicas</h2></div>
+                <ul class="skills-list">
+                    <li>JavaScript</li><li>Python</li><li>HTML</li><li>CSS</li>
+                    <li>AWS</li><li>Microsoft Azure</li><li>Linux</li><li>Windows</li>
+                    <li>Redes</li><li>Zabbix</li><li>Grafana</li><li>Power BI</li>
+                    <li data-i18n="skill-ai">Inteligência Artificial</li><li data-i18n="skill-automation">Automação</li>
+                </ul>
+            </section>
+
             <section id="projetos" class="section" aria-labelledby="projects-title">
-                <div class="section-heading"><p class="section-number">02</p><h2 id="projects-title" data-i18n="projects-title">Projetos em destaque</h2></div>
+                <div class="section-heading"><h2 id="projects-title" data-i18n="projects-title">Projetos em destaque</h2></div>
                 <div class="project-grid">
-                    <article class="project-card"><p class="project-index">01</p><h3 data-i18n="project-portfolio-title">Portfólio</h3><p data-i18n="project-portfolio-description">Meu portfólio pessoal, reunindo projetos, conhecimentos e experiências na área de tecnologia.</p><ul class="tags"><li data-i18n="tag-html">HTML</li><li data-i18n="tag-css">CSS</li><li data-i18n="tag-javascript">JavaScript</li></ul></article>
-                    <article class="project-card"><p class="project-index">02</p><h3 data-i18n="project-sentinel-title">SentinelWatch</h3><p data-i18n="project-sentinel-description">Projeto de monitoramento de infraestrutura utilizando Zabbix e Grafana para acompanhar a disponibilidade e o desempenho de ambientes monitorados.</p><ul class="tags"><li>Linux</li><li>Zabbix</li><li>Grafana</li><li data-i18n="tag-monitoring">Monitoramento</li></ul></article>
-                    <article class="project-card"><p class="project-index">03</p><h3 data-i18n="project-commercloud-title">CommerCloud</h3><p data-i18n="project-commercloud-description">Projeto acadêmico voltado à infraestrutura em Cloud, explorando soluções e serviços das plataformas AWS e Microsoft Azure.</p><ul class="tags"><li>AWS</li><li>Azure</li><li>Cloud Computing</li></ul></article>
-                    <article class="project-card"><p class="project-index">04</p><h3 data-i18n="project-smarthome-title">SmartHome Sensations</h3><p data-i18n="project-smarthome-description">Projeto multidisciplinar de IoT e acessibilidade, desenvolvido para explorar soluções de casa inteligente voltadas a pessoas com deficiência.</p><ul class="tags"><li>IoT</li><li data-i18n="tag-networking">Redes</li><li data-i18n="tag-automation">Automação</li></ul></article>
-                    <article class="project-card"><p class="project-index">05</p><h3 data-i18n="project-thevenin-title">Thevenin &amp; Norton</h3><p data-i18n="project-thevenin-description">Aplicação web voltada ao estudo e cálculo de circuitos elétricos utilizando os Teoremas de Thévenin e Norton.</p><ul class="tags"><li data-i18n="tag-html">HTML</li><li data-i18n="tag-css">CSS</li><li data-i18n="tag-javascript">JavaScript</li></ul></article>
-                    <article class="project-card"><p class="project-index">06</p><h3 data-i18n="project-praticando-title">Praticando JavaScript</h3><p data-i18n="project-praticando-description">Repositório dedicado ao estudo e prática de JavaScript, com exercícios, experimentos e projetos desenvolvidos durante meu processo de aprendizagem.</p><ul class="tags"><li data-i18n="tag-javascript">JavaScript</li></ul></article>
+                    <article class="project-card"><h3 data-i18n="project-thevenin-title">Thévenin &amp; Norton</h3><p data-i18n="project-thevenin-description">Projeto de faculdade: aplicação educacional interativa para estudo e cálculo de circuitos elétricos equivalentes.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><a class="project-link" href="https://github.com/JoaoT-dev/Thevenin-Norton" target="_blank" rel="noopener noreferrer" data-i18n="project-github">Ver no GitHub</a></article>
+                    <article class="project-card"><h3 data-i18n="project-azure-title">Azure AI Fundamentals</h3><p data-i18n="project-azure-description">Experimentação em Python com Azure AI Foundry, geração de imagens e análise multimodal.</p><ul class="tags"><li>Python</li><li>Azure AI</li><li>OpenAI</li></ul><a class="project-link" href="https://github.com/JoaoT-dev/Microsoft-Azure-AI-Fundamentals-AI-901" target="_blank" rel="noopener noreferrer" data-i18n="project-github">Ver no GitHub</a></article>
+                    <article class="project-card"><h3 data-i18n="project-powerbi-title">Fundamentos Power BI</h3><p data-i18n="project-powerbi-description">Coleção de dashboards educacionais para análise de dados e indicadores.</p><ul class="tags"><li>Power BI</li><li>Power Query</li><li>DAX</li></ul><a class="project-link" href="https://github.com/JoaoT-dev/Fundamentos-Power-BI" target="_blank" rel="noopener noreferrer" data-i18n="project-github">Ver no GitHub</a></article>
+                    <article class="project-card"><h3 data-i18n="project-praticando-title">Praticando JavaScript</h3><p data-i18n="project-praticando-description">Repositório educacional com exercícios de lógica, DOM e pequenos projetos.</p><ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li></ul><a class="project-link" href="https://github.com/JoaoT-dev/Praticando-JS" target="_blank" rel="noopener noreferrer" data-i18n="project-github">Ver no GitHub</a></article>
+                    <article class="project-card"><h3 data-i18n="project-projects-title">Catálogo de projetos</h3><p data-i18n="project-projects-description">Documentação acadêmica de redes, cloud, monitoramento, segurança e IoT.</p><ul class="tags"><li>Redes</li><li>Cloud</li><li>Monitoramento</li></ul><a class="project-link" href="https://github.com/JoaoT-dev/Projects" target="_blank" rel="noopener noreferrer" data-i18n="project-github">Ver no GitHub</a></article>
+                    <article class="project-card"><h3 data-i18n="project-portfolio-title">Portfólio</h3><p data-i18n="project-portfolio-description">Website pessoal responsivo com apresentação profissional e projetos.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><a class="project-link" href="https://github.com/JoaoT-dev/Portifolio" target="_blank" rel="noopener noreferrer" data-i18n="project-github">Ver no GitHub</a></article>
                 </div>
             </section>
 
             <section id="experiencias" class="section" aria-labelledby="experience-title">
-                <div class="section-heading"><p class="section-number">03</p><h2 id="experience-title" data-i18n="experience-title">Experiências &amp; atividades</h2></div>
+                <div class="section-heading"><h2 id="experience-title" data-i18n="experience-title">Experiências &amp; atividades</h2></div>
                 <ul class="experience-list"><li data-i18n="experience-1">Conclusão do curso Técnico em Redes de Computadores pelo SENAI</li><li data-i18n="experience-2">Participação na Tempest Academy Conference 2024</li><li data-i18n="experience-3">Visita técnica à Cisco São Paulo em 2025</li><li data-i18n="experience-4">Desenvolvimento de projetos pessoais e acadêmicos</li><li data-i18n="experience-5">Estudos contínuos em tecnologia e computação</li></ul>
             </section>
 
             <section id="certificados" class="section" aria-labelledby="certs-title">
-                <div class="section-heading"><p class="section-number">04</p><h2 id="certs-title" data-i18n="certs-title">Certificações</h2></div>
+                <div class="section-heading"><h2 id="certs-title" data-i18n="certs-title">Certificações</h2></div>
                 <ul class="certification-list"><li data-i18n="cert-ccna-intro">CCNA: Introduction to Networks</li><li data-i18n="cert-ccna-switch">CCNA: Switching, Routing, and Wireless Essentials</li><li data-i18n="cert-aws-found">AWS Academy: Cloud Foundations</li><li data-i18n="cert-aws-dev">AWS Academy: Cloud Developing</li></ul>
             </section>
 
             <section id="contato" class="section contact-section" aria-labelledby="contact-title">
-                <div class="section-heading"><p class="section-number">05</p><h2 id="contact-title" data-i18n="connect-title">Conecte-se comigo</h2></div>
+                <div class="section-heading"><h2 id="contact-title" data-i18n="connect-title">Conecte-se comigo</h2></div>
                 <p data-i18n="contact-copy">Estou aberto a oportunidades de estágio, projetos e conversas sobre tecnologia.</p>
                 <div class="contact-links"><a href="https://www.linkedin.com/in/joaotombi/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/JoaoT-dev" target="_blank" rel="noopener noreferrer">GitHub</a></div>
             </section>
